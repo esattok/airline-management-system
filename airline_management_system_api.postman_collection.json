@@ -1,0 +1,541 @@
+{
+  "info": {
+    "_postman_id": "686517c0-6b46-4bbd-8c5a-fdeaee56f94b",
+    "name": "airline_management_system_api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "16328268",
+    "_collection_link": "https://go.postman.co/collection/16328268-686517c0-6b46-4bbd-8c5a-fdeaee56f94b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Airplane API",
+      "item": [
+        {
+          "name": "List Airplanes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Airplane",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Airplane Flights",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/1/flights/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                "1",
+                "flights",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Airplane",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"tail_number\": \"TC-NRT\",\n    \"model\": \"Airbus A320\",\n    \"capacity\": 100,\n    \"production_year\": 2025,\n    \"status\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Airplane",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"model\": \"Boeing 747\",\n    \"production_year\": 2020\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Airplane",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/airplanes/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "airplanes",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Flight API",
+      "item": [
+        {
+          "name": "List Flights",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Flight",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Flight Reservations",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/1/reservations/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                "1",
+                "reservations",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Flight",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"flight_number\": \"TK2026\",\n    \"departure\": \"Heathrow Airport\",\n    \"destination\": \"Istanbul Airport\",\n    \"departure_time\": \"2026-03-01T10:00:00Z\",\n    \"arrival_time\": \"2026-03-01T13:00:00Z\",\n    \"airplane\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Flight",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"departure\": \"Esenboga Airport\",\n    \"destination\": \"Sabiha Gokcen Airport\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Flight",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter Flights",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/flights/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "flights",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "departure__icontains",
+                  "value": "Heathrow",
+                  "description": "Returns the flight that contins the value in the departure field",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "destination__icontains",
+                  "value": "Istanbul",
+                  "description": "Returns the flight that contins the value in the destination field",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "departure_time__date",
+                  "value": "2026-03-01",
+                  "description": "Returns the flight that has the exact date value in the departure_time field",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "departure_time__gte",
+                  "value": "2026-02-01T10:00:00Z",
+                  "description": "Returns the flight that has a departure_time field greater than or equal to the value here",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "departure_time__lte",
+                  "value": "2026-04-01T10:00:00Z",
+                  "description": "Returns the flight that has a departure_time field less than or equal to the value here",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "arrival_time__date",
+                  "value": "2026-05-01",
+                  "description": "Returns the flight that has the exact date value in the arrival_time field",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "arrival_time__gte",
+                  "value": "2026-04-01T10:00:00Z",
+                  "description": "Returns the flight that has an arrival_time field greater than or equal to the value here",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "arrival_time__lte",
+                  "value": "2026-06-01T10:00:00Z",
+                  "description": "Returns the flight that has an arrival_time field less than or equal to the value here",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reservation API",
+      "item": [
+        {
+          "name": "List Reservations",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/reservations/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "reservations",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Reservation",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/reservations/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "reservations",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Reservation",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"passenger_name\": \"Esad Tok\",\n    \"passenger_email\": \"test@gmail.com\",\n    \"flight\": 1,\n    \"status\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/reservations/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "reservations",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Reservation",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"passenger_name\": \"John Doe\",\n    \"passenger_email\": \"john@gmail.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/reservations/1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "reservations",
+                "1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
